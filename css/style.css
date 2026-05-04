@@ -1,0 +1,354 @@
+/* =========================================
+   1. RESET & VARIABLES ACTUALIZADAS
+   ========================================= */
+:root {
+    --bg-pure-white: #ffffff;
+    --bg-crema: #FFF9F6; /* El tono crema/nude para tarjetas y fondo de sección */
+    --text-black: #000000;
+    --text-white: #F5F0E6;
+    
+    /* Colores de botones según la imagen */
+    --btn-green: #239755;  /* Botón Detalles y WhatsApp */
+    --btn-brown: #8B3A3A;  /* Botón Enviar Correo */
+    
+    --shadow-soft: 0 10px 20px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    background-color: #E5E5E5; /* Fondo gris externo para resaltar el diseño */
+    color: var(--text-black);
+}
+
+/* Contenedor principal (Grid) */
+.main-layout {
+    max-width: 450px; /* Tamaño móvil como en Figma */
+    margin: 0 auto;
+    background-color: var(--bg-pure-white);
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+
+/* =========================================
+   2. NAVBAR (Negro con texto Blanco)
+   ========================================= */
+.navbar {
+    background-color: var(--text-black);
+    color: var(--text-white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.nav-links a {
+    color: var(--text-white);
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+/* =========================================
+   3. HEADER & HERO (Blanco y Minimalista)
+   ========================================= */
+.logo-container {
+    display: flex;
+    justify-content: center;
+    padding: 3rem 0;
+}
+
+.logo {
+    width: 80px;
+    filter: grayscale(100%); /* Asegura que el logo sea negro puro */
+}
+
+
+
+.hero-placeholder {
+    width: 100%;
+    height: 220px;
+    background-color: #D9D9D9;
+    border-radius: 15px;
+}
+
+
+/* Contenedor principal del Hero */
+.hero {
+    padding: 0; /* Quitamos padding para que el slide pueda ir de borde a borde si deseas */
+    width: 100%;
+}
+
+.carousel-container {
+    width: 100%;
+    overflow: hidden; /* Corta lo que sobresale */
+}
+
+.carousel-track {
+    display: flex;
+    overflow-x: auto; /* Permite el scroll horizontal */
+    scroll-snap-type: x mandatory; /* Fuerza a que se detenga en cada slide */
+    scroll-behavior: smooth;
+    gap: 10px; /* Espacio entre infografías */
+    padding: 0 1.5rem; /* El "aire" lateral alineado con tus textos */
+    scrollbar-width: none; /* Oculta scrollbar en Firefox */
+
+    /* Para que sea visible en todos los navegadores */
+    -webkit-overflow-scrolling: touch; 
+    scrollbar-width: thin; /* Firefox: barra fina */
+    scrollbar-color: var(--text-black) var(--bg-crema); /* Firefox: Negro sobre Crema */
+}
+
+
+
+/* Estilos para Chrome, Edge y Safari */
+.carousel-track::-webkit-scrollbar {
+    height: 8px; /* Altura de la barra horizontal */
+    display: block; /* Forzamos que se vea */
+}
+
+.carousel-track::-webkit-scrollbar-track {
+    background: var(--bg-crema); /* Fondo de la barra (tono crema) */
+    border-radius: 10px;
+}
+
+.carousel-track::-webkit-scrollbar-thumb {
+    background-color: var(--text-black); /* La parte que se mueve (negra) */
+    border-radius: 10px;
+    border: 2px solid var(--bg-crema); /* Pequeño borde para que no pegue al borde */
+}
+
+.carousel-track::-webkit-scrollbar-thumb:hover {
+    background-color: #6d6b6b; /* Un gris oscuro al pasar el mouse */
+}
+
+
+
+.carousel-slide {
+    flex: 0 0 100%; /* Cada slide ocupa el 100% del ancho del contenedor */
+    scroll-snap-align: center; /* Alinea el slide al centro al soltar el scroll */
+    display: flex;
+    justify-content: center;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px; /* Manteniendo el estilo de image_a2a25b.png */
+    object-fit: cover;
+    background-color: #D9D9D9; /* Placeholder mientras carga la imagen */
+}
+
+
+
+/* =========================================
+   4. NOVEDADES (Tarjetas Cremita)
+   ========================================= */
+.about h2, .catalog h2, .contact h2 {
+    font-weight: 900;
+    margin-bottom: 1.5rem;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 columnas como en la imagen */
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--bg-crema); /* Fondo cremita */
+    border-radius: 25px;
+    padding: 1.2rem;
+    box-shadow: var(--shadow-soft);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 220px;
+}
+
+
+
+.btn-details {
+    background-color: var(--btn-green);
+    color: var(--text-white);
+    border: none;
+    padding: 0.6rem 0;
+    width: 100%;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.card-img-container {
+    width: 100%;
+    height: 180px; /* Ajusta esta altura según tu diseño de Figma */
+    overflow: hidden;
+    border-radius: 15px; /* Para que la foto también tenga bordes redondeados */
+    margin-bottom: 1rem;
+}
+
+/* La magia para que la foto no se rompa */
+.product-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Corta la imagen para llenar el recuadro sin deformarla */
+    object-position: center; /* Centra la parte importante de la foto */
+    display: block;
+}
+
+
+
+/* =========================================
+   5. CONTACTO (Estructura Flex)
+   ========================================= */
+.contact-box {
+    background-color: var(--bg-crema); /* Fondo cremita */
+    border-radius: 25px;
+    padding: 2rem 1.5rem;
+    box-shadow: var(--shadow-soft);
+}
+
+.contact-box h3 {
+    font-size: 1rem;
+    margin-bottom: 1.2rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    background: var(--bg-pure-white);
+    border: 1px solid #F0E0D6;
+    padding: 0.8rem;
+    border-radius: 8px;
+    outline: none;
+}
+
+.btn-send {
+    background-color: var(--btn-brown);
+    color: var(--text-white);
+    border: none;
+    padding: 0.8rem;
+    border-radius: 10px;
+    font-weight: bold;
+    margin: 1rem 0;
+}
+
+.btn-whatsapp {
+    display: block;
+    background-color: var(--btn-green);
+    color: var(--text-white);
+    text-align: center;
+    text-decoration: none;
+    padding: 0.8rem;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* =========================================
+   6. FOOTER 
+   ========================================= */
+.footer {
+    padding: 2rem;
+    text-align: center;
+    font-size: 0.7rem;
+    background-color: var(--bg-pure-white);
+}
+
+
+
+/* =========================================
+   TEXTOS
+   ========================================= */
+
+
+section {
+    /* Agregamos un padding lateral generoso (ejemplo: 2rem o 30px) */
+    padding: 3rem 1.8rem; 
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.about h2 {
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin-bottom: 1.5rem;
+    /* Esto asegura que el título también respete el alineado */
+}
+
+.about p {
+    font-size: 0.95rem;
+    line-height: 1.6; /* Esto da espacio entre líneas de texto */
+    color: var(--text-black);
+    text-align: left;
+    /* Eliminamos cualquier margen extraño que pegue el texto al borde */
+    margin: 0; 
+}
+
+
+@media (min-width: 768px) {
+    .main-layout {
+        max-width: 1000px; /* Se ensancha en escritorio */
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(4, 1fr); /* 4 columnas en PC */
+    }
+
+    .about p {
+        max-width: 800px; /* Limitamos el ancho de lectura */
+    }
+    /* Limitamos el ancho total del carrusel para que no sea gigante */
+    .carousel-container {
+        max-width: 900px; 
+        margin: 0 auto; /* Centramos el carrusel */
+    }
+
+    .carousel-track {
+        /* En web, mostramos 2 imágenes o 1 y media para invitar a scrollear */
+        gap: 20px; 
+        padding: 1rem 0;
+    }
+
+    .carousel-slide {
+        /* Cambiamos el ancho: 50% para ver dos, o 100% pero limitado por el container */
+        flex: 0 0 calc(90% - 10px); 
+    }
+
+    .carousel-slide img {
+        height: 450px; /* Altura fija en web para mantener uniformidad */
+        object-fit: cover; /* Recorta la imagen para que llene el espacio sin deformarse */
+    }
+    
+
+    .carousel-track {
+    cursor: grab;
+    }
+    .carousel-track:active {
+    cursor: grabbing;
+    }
+
+}
+

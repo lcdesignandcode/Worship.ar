@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worship.ar - Catálogo</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <div class="main-layout">
+        
+        <!-- 1. NAVBAR -->
+        <nav class="navbar">
+            <!-- El icono de rayas es ilustrativo -->
+            <div class="menu-icon">☰</div> 
+            <ul class="nav-links">
+                <li><a href="#novedades">Novedades</a></li>
+                <li><a href="#quienes-somos">Quienes Somos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- 2. HEADER / LOGO -->
+        <header class="logo-container">
+            <img src="img/logo/logo.png" alt="Worship.ar Logo" class="logo">
+        </header>
+
+        <main>
+            <!-- 3. HERO / BANNER -->
+             <section class="hero">
+             <div class="carousel-container">
+               <div class="carousel-track">
+                 <!-- Infografía 1 -->
+                 <div class="carousel-slide">
+                 <img src="img/bannerUno.webp" alt="Infografía 1">
+                 </div>
+                 <!-- Infografía 2 -->
+                 <div class="carousel-slide">
+                 <img src="img/penguin0001.png" alt="Infografía 2">
+                 </div>
+                 <!-- Infografía 3 -->
+                 <div class="carousel-slide">
+                 <img src="img/bannerDos.webp" alt="Infografía 3">
+                 </div>
+                </div>
+             </div>
+             </section>
+
+            <!-- 4. QUIENES SOMOS -->
+            <section id="quienes-somos" class="about">
+                <h2>Quienes Somos ...</h2>
+                <p>
+                    En Worship, nos apasiona la moda sin etiquetas. Creemos en prendas que se adaptan a las personas, no a los géneros.
+                    Marcas de USA sin moverte de ARG. Curadores de moda, tech y accesorios. Stock real 📦, entrega inmediata y talles. Visita la sección de Contacto para comunicarte directamente con nuestro equipo.
+                </p>
+            </section>
+
+            <!-- 5. NOVEDADES (CATÁLOGO) -->
+            <section id="novedades" class="catalog">
+                <h2>Novedades</h2>
+                <div class="card-grid">
+                    <!-- Card 1 -->
+
+                    <!-- Ejemplo para Card 1 -->
+                    <article class="card">
+                        <div class="card-img-container">
+                        <img src="img/penguin0001.png" alt="Chomba Hombre" class="product-photo">
+                        </div>
+                        <h4>Chomba Penguin</h4>
+                        <a href="https://wa.me/5491125762390" target="_blank" rel="noopener noreferrer" class="btn-details" style="text-decoration: none; display: flex; align-items: center; justify-content: center;">Detalles</a>
+                        
+                    </article>
+
+                    <article class="card">
+                        <div class="card-img-container">
+                        <img src="img/guess0001.jpeg" alt="Remera Mujer" class="product-photo">
+                        </div>
+                        <h4>Remera Guess</h4>
+                        <button class="btn-details">Detalles</button>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="card-img-container">
+                        <img src="img/nike0001.jpeg" alt="Short Fit" class="product-photo">
+                        </div>
+                        <h4>Short Fit Nike</h4>
+                        <button class="btn-details">Detalles</button>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="card-img-container">
+                        <img src="img/polo0001.png" alt="Remera Hombre" class="product-photo">
+                        </div>
+                        <h4>Remeras Polo</h4>
+                        <button class="btn-details">Detalles</button>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="card-img-container">
+                        <img src="img/16.jpg" alt="Blusa Mujer" class="product-photo">
+                        </div>
+                        <h4>Blusa HyM</h4>
+                        <button class="btn-details">Detalles</button>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="card-img-container">
+                        <img src="img/tommy 0002.jpeg" alt="Mochila" class="product-photo">
+                        </div>
+                        <h4>Mochila Urban Tommy</h4>
+                        <button class="btn-details">Detalles</button>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="card-img-container">
+                        <img src="img/underArmour0001.jpeg" alt="Mochila" class="product-photo">
+                        </div>
+                        <h4>Mochila Armour</h4>
+                        <button class="btn-details">Detalles</button>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="card-img-container">
+                        <img src="img/calvin0001.jpeg" alt="Buzo" class="product-photo">
+                        </div>
+                        <h4>Buzo Calvin</h4>
+                        <button class="btn-details">Detalles</button>
+                    </article>
+                    
+
+                </div>
+            </section>
+
+            <!-- 6. CONTACTO -->
+            <section id="contacto" class="contact">
+                <h2>Contacto</h2>
+                <div class="contact-box">
+                    <h3>Envianos un Mensaje</h3>
+                    <form action="https://formspree.io/f/xlgzgyoo" method="post">
+                        <input type="text" name="name" placeholder="Nombre" required>
+                        <input type="email" name="email" placeholder="Tu Email" required>
+                        <textarea name="message" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                        <button type="submit" class="btn-send">Enviar Correo</button>
+                        <!--<input type="hidden" name="_next" value="https://tu-sitio.com/gracias.html">-->
+                    </form>
+
+                    <div class="whatsapp-section">
+                        <h3>Atencion Inmediata</h3>
+                        <p>¿Tenés dudas sobre talles o stock? Escribinos ahora:</p>
+                        <a href="https://wa.me/5491125762390" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                        Chat por WhatsApp
+                        </a>
+                        
+
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- 7. FOOTER -->
+        <footer class="footer">
+            <p>© 2026 LCDesign&Code.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
